@@ -1,7 +1,0 @@
-{
-  "name": "netlify-xhttp-relay",
-  "version": "1.1.0",
-  "description": "Edge XHTTP relay for Xray/V2Ray on Netlify",
-  "private": true,
-  "license": "MIT"
-}
